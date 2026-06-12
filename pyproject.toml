@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tgd-skill-scaffold"
+version = "1.0.0"
+description = "Scaffold new tGD skills with proper structure and templates"
+requires-python = ">=3.10"
+dependencies = [
+    "click>=8.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+    "ruff>=0.1.0",
+]
+
+[project.scripts]
+tgd-skill-scaffold = "tgd_skill_scaffold.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
